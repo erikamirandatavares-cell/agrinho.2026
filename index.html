@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="agrinho, sustentabilidade, calculadora de água">
+    <title>Calculadora de Água | Projeto Agrinho</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>💧 EcoAgua - Agrinho</h1>
+        <p>Calcule seu consumo diário e ajude o planeta!</p>
+    </header>
+
+    <main>
+        <section id="calculadora">
+            <h2>Calculadora de Consumo</h2>
+            <form id="waterForm">
+                <div class="input-group">
+                    <label for="banho">Tempo de banho (minutos):</label>
+                    <input type="number" id="banho" placeholder="Ex: 10" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="louca">Lavar louça (minutos):</label>
+                    <input type="number" id="louca" placeholder="Ex: 15" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="escovacao">Escovar os dentes (vezes ao dia):</label>
+                    <input type="number" id="escovacao" placeholder="Ex: 3" required>
+                </div>
+
+                <button type="button" onclick="calcularConsumo()">Calcular Gasto Total</button>
+            </form>
+
+            <div id="resultado" class="hidden">
+                <h3>Seu consumo estimado:</h3>
+                <p id="totalLitros">0 Litros</p>
+                <small id="dicaSustentavel"></small>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Projeto Agrinho - Educação e Sustentabilidade</p>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
